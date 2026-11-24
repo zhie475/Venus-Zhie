@@ -81,6 +81,12 @@
             android:name=".Home.pertemuan_12.TwelfthActivity"
             android:exported="false" />
 
+        <!-- Note -->
+        <activity
+            android:name=".Note.NoteFormActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
     </application>
 
 </manifest>

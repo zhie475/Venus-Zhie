@@ -10,6 +10,7 @@ import com.example.venus_zhierly.Home.HomeFragment
 import com.example.venus_zhierly.Message.MessageFragment
 import com.example.venus_zhierly.More.MoreFragment
 import com.example.venus_zhierly.databinding.ActivityBaseBinding
+import com.example.venus_zhierly.Note.NoteFragment
 
 class BaseActivity : AppCompatActivity() {
     private lateinit var binding: ActivityBaseBinding
@@ -43,6 +44,10 @@ class BaseActivity : AppCompatActivity() {
                 }
                 R.id.more -> {
                     replaceFragment(MoreFragment())
+                    true
+                }
+                R.id.note -> {
+                    replaceFragment(NoteFragment())
                     true
                 }
                 else -> false
