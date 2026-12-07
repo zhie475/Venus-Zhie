@@ -247,6 +247,34 @@
                             app:cornerRadius="12dp" />
                     </LinearLayout>
 
+                    <!-- Baris 6: Pertemuan 13 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="64dp"
+                        android:layout_marginTop="12dp"
+                        android:baselineAligned="false"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnToThirteenth"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginEnd="6dp"
+                            android:layout_weight="1"
+                            android:insetTop="0dp"
+                            android:insetBottom="0dp"
+                            android:maxLines="2"
+                            android:text="Pertemuan 13"
+                            android:textSize="13sp"
+                            app:cornerRadius="12dp" />
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_marginStart="6dp"
+                            android:layout_weight="1" />
+                    </LinearLayout>
+
                     <!-- Logout paling bawah -->
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/btnLogout"

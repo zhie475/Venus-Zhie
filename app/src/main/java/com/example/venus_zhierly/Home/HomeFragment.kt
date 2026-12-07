@@ -15,7 +15,8 @@ import com.example.venus_zhierly.Home.pertemuan4.FourthActivity
 import com.example.venus_zhierly.Home.pertemuan7.SixthActivity
 import com.example.venus_zhierly.Home.pertemuan_10.TenthActivity
 import com.example.venus_zhierly.Home.pertemuan_11.EleventhActivity
-import com.example.venus_zhierly.Home.pertemuan_12.TwelfthActivity // BARU
+import com.example.venus_zhierly.Home.pertemuan_12.TwelfthActivity
+import com.example.venus_zhierly.Home.pertemuan_13.ThirteenthActivity
 import com.example.venus_zhierly.Home.pertemuan_5.FifthActivity
 import com.example.venus_zhierly.databinding.FragmentHomeBinding
 
@@ -78,9 +79,14 @@ class HomeFragment : Fragment() {
             startActivity(Intent(requireContext(), EleventhActivity::class.java))
         }
 
-        // BARU: Pertemuan 12
+        // Pertemuan 12
         binding.btnToTwelfth.setOnClickListener {
             startActivity(Intent(requireContext(), TwelfthActivity::class.java))
+        }
+
+        // Pertemuan 13
+        binding.btnToThirteenth.setOnClickListener {
+            startActivity(Intent(requireContext(), ThirteenthActivity::class.java))
         }
 
         // Logout
